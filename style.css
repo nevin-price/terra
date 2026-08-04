@@ -245,17 +245,10 @@ textarea,
     justify-content: center;
 }
 
-#contact-name {
+#contact-name, #contact-email, #contact-issue {
     width: 185px;
     padding: 10px;
     margin-right: 5px;
-}
-
-#contact-email {
-    width: 185px;
-    padding: 10px;
-    margin-left: 5px;
-
 }
 
 #contact-message {
