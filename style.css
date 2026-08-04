@@ -1,0 +1,274 @@
+html, body {
+  overflow: hidden;
+  height: 100%;
+}
+
+nav ul {
+    display: inline-block;
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    align-items: center;
+    height: 60px;
+}
+
+.right {
+    margin-left: auto;
+    font-size: 20px;
+    color: #3d4e36;
+}
+
+nav li {
+    display: inline-block;
+}
+
+/*boxshadow taken from Starbucks*/
+nav {
+    background-color: #FDF7F2;
+    padding: 10px 10px;
+    text-align: left;
+    border-bottom: 1px solid lightgray;
+    box-shadow: 0px 4px 6px -2px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+nav a {
+    color: black ;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 20px;
+    top: 0;
+
+}
+
+
+
+body {
+    color: #FDF7F2;
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    background-color: #fdf7f2;
+    margin: 0;
+}
+
+nav a:hover {
+    color: #4f351c;
+    cursor: pointer;
+}
+
+#home {
+    width: 100px;
+    height: auto;
+    text-align: left;
+    display: block;
+}
+
+
+#home:hover {
+    color: #4f351c;
+    cursor: pointer;
+}
+
+#signin-btn {
+    position: fixed;
+    right: 140px;
+    margin: 20px 20px;
+    padding: 5px 5px;
+    background-color: #FDF7F2;
+    border: 1px solid #4f351c;
+    color: #4f351c;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    cursor: pointer;
+}
+
+#feedback {
+    position: fixed;
+    right: 0;
+    margin: 20px 20px;
+    padding: 5px 5px;
+    background-color: #FDF7F2;
+    border: 1px solid #4f351c;
+    color: #4f351c;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    cursor: pointer;
+}
+
+#signin-btn:hover{
+    cursor: pointer;
+
+}
+
+
+hero {
+    
+}
+
+#terralogo{
+    width: 50%;
+}
+
+#coffeecup{
+    width: 50%;
+    height: 80%;
+    position: absolute;
+    right: 0;
+    margin-bottom: 20px;
+}
+
+#herotext{
+    color: #4f351c;
+    font-family: 'Raleway', sans-serif;
+    font-size: 36px;
+    margin-left: 80px;
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #3d4e36;
+    padding: 42px 30px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 65px;
+    color: #FDF7F2;
+    font-size: 24px;
+    font-family: 'Raleway', sans-serif;
+    font-style: italic;
+    font-weight: 100;
+}
+
+#contact-page { 
+    justify-content: center;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+#contact-body {
+    display: block;
+    overflow-x: hidden;
+
+}
+
+#contact-block {
+    display: flex;
+    flex-direction: row;
+    color: black;
+    align-items: center;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+    flex: 1;
+
+}
+
+.contact-logo {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    box-sizing: border-box;
+    width: 40%;
+    height: 50%;
+    border-right: 5px lightgray;
+    box-shadow: 4px 0px 10px -3px rgba(0, 0, 0, 0.05);
+    flex-direction: column;
+    padding: 40px;
+    align-self: stretch;
+}
+
+.contact-logo h1 {
+    font-weight: 250;
+}
+
+.contact-logo img {
+    width: 50%;
+    height: auto;
+    text-align: center;
+}
+
+.contact-box {
+    display: flex;
+    box-sizing: border-box;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-weight: 250;
+    font-family: 'Playfair Display', serif;
+    flex-grow: 1;
+}
+
+.contact-box h1{
+    font-weight: 250;
+}
+
+input,
+textarea,
+#contact-button {
+    font-family: inherit;
+    padding: 10px;
+}
+
+#contact-button {
+    background-color: #7da88f;
+}
+
+#contact-button:hover {
+    background-color: #3d4e36;
+    cursor: pointer;
+}
+
+
+#contact-top {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+}
+
+#contact-name {
+    width: 185px;
+    padding: 10px;
+    margin-right: 5px;
+}
+
+#contact-email {
+    width: 185px;
+    padding: 10px;
+    margin-left: 5px;
+
+}
+
+#contact-message {
+    width: 405px;
+    height: 100px;
+    resize: none;
+    margin: 20px;
+    padding: 10px;
+}
+
+
+/* #dark brown #2d1e10 */
+/* #espresso brown #4f351c */
+/* #sand #FDF7F2 */
+/* #darkgreen #3d4e36 */
+/* #lightgreen #7da88f */
